@@ -1,0 +1,2 @@
+-keep class com.student.taskmanager.models.** { *; }
+-keep class com.student.taskmanager.database.** { *; }

@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/item_onboarding.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/item_onboarding.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/activity_add_edit_task.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_add_edit_task.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/activity_task_detail.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_task_detail.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/activity_login.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/activity_profile.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/item_task.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/activity_dashboard.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/activity_home.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/activity_statistics.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_statistics.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/activity_register.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-mergeDebugResources-34:/layout/activity_splash.xml",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_splash.xml"
+    }
+]

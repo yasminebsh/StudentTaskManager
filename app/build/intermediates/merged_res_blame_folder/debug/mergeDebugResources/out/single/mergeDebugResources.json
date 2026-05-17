@@ -1,0 +1,242 @@
+[
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_team.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_team.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_email.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_email.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_circle_white_transparent.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_circle_white_transparent.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_activity_dashboard.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_item_onboarding.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/item_onboarding.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/anim_slide_in_right.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_bell.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_bell.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_dot_projet.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_dot_projet.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/anim_slide_in_left.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_notification.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_calendar.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_calendar.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_circle_accent.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_circle_accent.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_activity_splash.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_team_onboard.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_team_onboard.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_lock.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_add.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_home.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_item_task.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_binome_chip.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_binome_chip.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_activity_task_detail.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_task_detail.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_book.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_book.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_header_gradient.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_header_gradient.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_school.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_school.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/color_nav_item_color.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/color/nav_item_color.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/anim_slide_out_left.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_date_picker.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_date_picker.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_activity_login.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_stats_onboard.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_stats_onboard.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_dot_personnel.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_dot_personnel.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_dot_devoir.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_dot_devoir.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_tasks_onboard.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_tasks_onboard.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_tab_indicator_selector.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/tab_indicator_selector.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_launcher.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/anim_fade_in.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/anim_fade_out.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/anim/fade_out.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/anim_slide_in_down.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/anim/slide_in_down.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_activity_profile.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_dot_examen.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_dot_examen.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_activity_register.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_arrow_right.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_arrow_right.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_notes.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_notes.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_person.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_stats.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_stats.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_activity_add_edit_task.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_add_edit_task.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_time.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_time.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_category_chip.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_category_chip.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_flag.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_flag.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_activity_home.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_launcher_round.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_badge.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_badge.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/layout_activity_statistics.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/layout/activity_statistics.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/anim_slide_in_up.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/anim/slide_in_up.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/anim_slide_out_right.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_dot_cours.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_dot_cours.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_avatar_accent.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_avatar_accent.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_avatar_large.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_avatar_large.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_bg_splash.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/bg_splash.xml"
+    },
+    {
+        "merged": "com.student.taskmanager.app-debug-35:/drawable_ic_reminder_onboard.xml.flat",
+        "source": "com.student.taskmanager.app-main-37:/drawable/ic_reminder_onboard.xml"
+    }
+]

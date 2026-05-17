@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette — Deep Indigo + Electric Teal -->
+    <color name="primary">#151C3B</color>
+    <color name="primary_dark">#0B1020</color>
+    <color name="primary_light">#232D5E</color>
+    <color name="accent">#00D4AA</color>
+    <color name="accent_dark">#00A98A</color>
+    <color name="accent_light">#40E0C0</color>
+    <color name="accent_alpha">#2000D4AA</color>
+
+    <!-- Background Colors -->
+    <color name="bg_main">#F0F3FF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_dark">#151C3B</color>
+    <color name="bg_surface">#F8FAFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#151C3B</color>
+    <color name="text_secondary">#5A6490</color>
+    <color name="text_hint">#9AA3C8</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_accent">#00D4AA</color>
+
+    <!-- Task Priority Colors -->
+    <color name="priority_high">#F5365C</color>
+    <color name="priority_medium">#FB8C00</color>
+    <color name="priority_low">#11CDEF</color>
+
+    <!-- Priority backgrounds (translucent) -->
+    <color name="priority_high_bg">#1AF5365C</color>
+    <color name="priority_medium_bg">#1AFB8C00</color>
+    <color name="priority_low_bg">#1A11CDEF</color>
+
+    <!-- Task Category Colors -->
+    <color name="category_cours">#5E72E4</color>
+    <color name="category_devoir">#F5365C</color>
+    <color name="category_examen">#FF6B35</color>
+    <color name="category_projet">#2DCE89</color>
+    <color name="category_personnel">#11CDEF</color>
+    <color name="category_autre">#8898AA</color>
+
+    <!-- Status Colors -->
+    <color name="status_todo">#8898AA</color>
+    <color name="status_inprogress">#FB8C00</color>
+    <color name="status_done">#2DCE89</color>
+    <color name="status_overdue">#F5365C</color>
+
+    <!-- UI Elements -->
+    <color name="divider">#E8ECF8</color>
+    <color name="shadow">#0D151C3B</color>
+    <color name="ripple">#1A00D4AA</color>
+    <color name="overlay">#99151C3B</color>
+    <color name="card_border">#EEF1FF</color>
+
+    <!-- Gradient -->
+    <color name="gradient_start">#151C3B</color>
+    <color name="gradient_end">#232D5E</color>
+    <color name="gradient_accent_start">#00D4AA</color>
+    <color name="gradient_accent_end">#0099FF</color>
+</resources>
